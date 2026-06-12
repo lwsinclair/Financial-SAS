@@ -1,0 +1,8 @@
+{
+  "bundle": "t002_capm_ff_regression",
+  "source_file": "Sample_10_06_2020.sas",
+  "source_blob_sha": "aac5870d0783bf15eebc38ed212ceddec2542ddf",
+  "source_commit": "2e9af1cb97929de1d89f265655933a3d8f0b2a44",
+  "tier": "real_data",
+  "notes": "CAPM and Fama-French 3-factor regressions; LIBNAME rewritten to PROC IMPORT; mock FF factors and stock returns for permnos 10107/12060/12282"
+}

@@ -1,0 +1,19 @@
+{
+  "_captured_at": "2026-06-12T01:45:00Z",
+  "_captured_run_id": "r_019eb97f23777012b6751d6c8a59cd87",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: DATA ff_raw",
+    "NOTE: PROC REG data=full",
+    "NOTE: PROC REG: processed 3 job(s) in batch"
+  ],
+  "log_does_not_contain": [
+    "ERROR:",
+    "[JENNER-ERROR"
+  ],
+  "diagnostics": {
+    "parse_warnings": [],
+    "runtime_warnings": []
+  }
+}

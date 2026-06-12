@@ -1,0 +1,86 @@
+                                                   The REG Procedure                                                    
+                                                     Model: MODEL1                                                      
+                                             Dependent Variable: _7_yr_ret                                              
+
+Source                 DF  Sum of Squares  Mean Square   F Value    Pr > F
+---------------  --------  --------------  -----------  --------  --------
+Model                   1         0.03564      0.03564    747.46    <.0001
+Error                  18         0.00086      0.00005                    
+Corrected Total        19         0.03650                                 
+
+Root MSE           0.00691    R-Square            0.9765
+Dependent Mean       0.07735    Adj R-Sq            0.9752
+Coeff Var          8.92699
+
+                       Parameter Estimates                       
+
+Variable         DF  Estimate  Standard Error   t Value  Pr > |t|
+---------  --------  --------  --------------  --------  --------
+Intercept         1   0.24402         0.00629     38.80    <.0001
+cape              1  -0.00783         0.00029    -27.34    <.0001
+
+                                                   The REG Procedure                                                    
+                                                     Model: MODEL1                                                      
+                                             Dependent Variable: _7_yr_ret                                              
+
+Source                 DF  Sum of Squares  Mean Square   F Value    Pr > F
+---------------  --------  --------------  -----------  --------  --------
+Model                   2         0.03577      0.01789    421.31    <.0001
+Error                  17         0.00072      0.00004                    
+Corrected Total        19         0.03650                                 
+
+Root MSE           0.00652    R-Square            0.9802
+Dependent Mean       0.07735    Adj R-Sq            0.9779
+Coeff Var          8.42384
+
+                       Parameter Estimates                       
+
+Variable         DF  Estimate  Standard Error   t Value  Pr > |t|
+---------  --------  --------  --------------  --------  --------
+Intercept         1   0.19912         0.02574      7.74    <.0001
+cape              1  -0.01109         0.00184     -6.03    <.0001
+gold_pr           1   0.00033         0.00019      1.79    0.0908
+
+                                                   The REG Procedure                                                    
+                                                     Model: MODEL1                                                      
+                                           Dependent Variable: _7_yr_ret_gold                                           
+
+Source                 DF  Sum of Squares  Mean Square   F Value    Pr > F
+---------------  --------  --------------  -----------  --------  --------
+Model                   1         0.01443      0.01443     40.41    <.0001
+Error                  18         0.00643      0.00036                    
+Corrected Total        19         0.02086                                 
+
+Root MSE           0.01890    R-Square            0.6918
+Dependent Mean       0.00105    Adj R-Sq            0.6747
+Coeff Var       1799.93394
+
+                       Parameter Estimates                       
+
+Variable         DF  Estimate  Standard Error   t Value  Pr > |t|
+---------  --------  --------  --------------  --------  --------
+Intercept         1   0.10712         0.01721      6.22    <.0001
+cape              1  -0.00498         0.00078     -6.36    <.0001
+
+                                                   The REG Procedure                                                    
+                                                     Model: MODEL1                                                      
+                                           Dependent Variable: _7_yr_ret_gold                                           
+
+Source                 DF  Sum of Squares  Mean Square   F Value    Pr > F
+---------------  --------  --------------  -----------  --------  --------
+Model                   2         0.01610      0.00805     28.70    <.0001
+Error                  17         0.00477      0.00028                    
+Corrected Total        19         0.02086                                 
+
+Root MSE           0.01674    R-Square            0.7715
+Dependent Mean       0.00105    Adj R-Sq            0.7447
+Coeff Var       1594.73033
+
+                       Parameter Estimates                       
+
+Variable         DF  Estimate  Standard Error   t Value  Pr > |t|
+---------  --------  --------  --------------  --------  --------
+Intercept         1   0.26385         0.06614      3.99    0.0009
+cape              1   0.00640         0.00473      1.35    0.1933
+gold_pr           1  -0.00116         0.00048     -2.44    0.0262
+

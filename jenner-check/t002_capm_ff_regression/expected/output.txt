@@ -1,0 +1,360 @@
+
+permno=10107.0
+
+                                                   The REG Procedure                                                    
+                                                     Model: MODEL1                                                      
+                                               Dependent Variable: ex_ret                                               
+
+Source                 DF  Sum of Squares  Mean Square   F Value    Pr > F
+---------------  --------  --------------  -----------  --------  --------
+Model                   1         0.00161      0.00161     44.39    0.0003
+Error                   7         0.00025      0.00004                    
+Corrected Total         8         0.00187                                 
+
+Root MSE           0.00603    R-Square            0.8638
+Dependent Mean       0.00603    Adj R-Sq            0.8443
+Coeff Var        100.07745
+
+                       Parameter Estimates                       
+
+Variable         DF  Estimate  Standard Error   t Value  Pr > |t|
+---------  --------  --------  --------------  --------  --------
+Intercept         1  -0.00175         0.00232     -0.75    0.4767
+mktrf             1   1.98193         0.29748      6.66    0.0003
+
+
+permno=12060.0
+
+                                                   The REG Procedure                                                    
+                                                     Model: MODEL1                                                      
+                                               Dependent Variable: ex_ret                                               
+
+Source                 DF  Sum of Squares  Mean Square   F Value    Pr > F
+---------------  --------  --------------  -----------  --------  --------
+Model                   1         0.00000      0.00000      0.00    0.9830
+Error                   7         0.00085      0.00012                    
+Corrected Total         8         0.00085                                 
+
+Root MSE           0.01102    R-Square            0.0001
+Dependent Mean       0.00377    Adj R-Sq           -0.1428
+Coeff Var        292.17998
+
+                       Parameter Estimates                       
+
+Variable         DF  Estimate  Standard Error   t Value  Pr > |t|
+---------  --------  --------  --------------  --------  --------
+Intercept         1   0.00382         0.00425      0.90    0.3985
+mktrf             1  -0.01203         0.54344     -0.02    0.9830
+
+
+permno=12282.0
+
+                                                   The REG Procedure                                                    
+                                                     Model: MODEL1                                                      
+                                               Dependent Variable: ex_ret                                               
+
+Source                 DF  Sum of Squares  Mean Square   F Value    Pr > F
+---------------  --------  --------------  -----------  --------  --------
+Model                   1         0.00002      0.00002      0.32    0.5875
+Error                   7         0.00038      0.00005                    
+Corrected Total         8         0.00040                                 
+
+Root MSE           0.00739    R-Square            0.0441
+Dependent Mean       0.00142    Adj R-Sq           -0.0924
+Coeff Var        522.50367
+
+                       Parameter Estimates                       
+
+Variable         DF  Estimate  Standard Error   t Value  Pr > |t|
+---------  --------  --------  --------------  --------  --------
+Intercept         1   0.00060         0.00285      0.21    0.8387
+mktrf             1   0.20734         0.36472      0.57    0.5875
+
+
+permno=10107.0
+
+                                                   The REG Procedure                                                    
+                                                     Model: MODEL1                                                      
+                                               Dependent Variable: ex_ret                                               
+
+Source                 DF  Sum of Squares  Mean Square   F Value    Pr > F
+---------------  --------  --------------  -----------  --------  --------
+Model                   3         0.00166      0.00055     12.89    0.0087
+Error                   5         0.00021      0.00004                    
+Corrected Total         8         0.00187                                 
+
+Root MSE           0.00654    R-Square            0.8855
+Dependent Mean       0.00603    Adj R-Sq            0.8168
+Coeff Var        108.55225
+
+                       Parameter Estimates                       
+
+Variable         DF  Estimate  Standard Error   t Value  Pr > |t|
+---------  --------  --------  --------------  --------  --------
+Intercept         1  -0.00412         0.00351     -1.17    0.2935
+mktrf             1   1.74246         0.40677      4.28    0.0078
+hml               1   1.73484         1.87038      0.93    0.3962
+smb               1   2.02471         2.07768      0.97    0.3746
+
+
+permno=12060.0
+
+                                                   The REG Procedure                                                    
+                                                     Model: MODEL1                                                      
+                                               Dependent Variable: ex_ret                                               
+
+Source                 DF  Sum of Squares  Mean Square   F Value    Pr > F
+---------------  --------  --------------  -----------  --------  --------
+Model                   3         0.00067      0.00022      6.15    0.0393
+Error                   5         0.00018      0.00004                    
+Corrected Total         8         0.00085                                 
+
+Root MSE           0.00602    R-Square            0.7869
+Dependent Mean       0.00377    Adj R-Sq            0.6591
+Coeff Var        159.59126
+
+                       Parameter Estimates                       
+
+Variable         DF  Estimate  Standard Error   t Value  Pr > |t|
+---------  --------  --------  --------------  --------  --------
+Intercept         1   0.00695         0.00323      2.15    0.0842
+mktrf             1   0.27101         0.37419      0.72    0.5014
+hml               1  -0.78715         1.72057     -0.46    0.6665
+smb               1  -3.35843         1.91127     -1.76    0.1392
+
+
+permno=12282.0
+
+                                                   The REG Procedure                                                    
+                                                     Model: MODEL1                                                      
+                                               Dependent Variable: ex_ret                                               
+
+Source                 DF  Sum of Squares  Mean Square   F Value    Pr > F
+---------------  --------  --------------  -----------  --------  --------
+Model                   3         0.00013      0.00004      0.81    0.5387
+Error                   5         0.00027      0.00005                    
+Corrected Total         8         0.00040                                 
+
+Root MSE           0.00733    R-Square            0.3282
+Dependent Mean       0.00142    Adj R-Sq           -0.0750
+Coeff Var        518.30999
+
+                       Parameter Estimates                       
+
+Variable         DF  Estimate  Standard Error   t Value  Pr > |t|
+---------  --------  --------  --------------  --------  --------
+Intercept         1   0.00005         0.00394      0.01    0.9902
+mktrf             1   0.16622         0.45609      0.36    0.7304
+hml               1  -0.25758         2.09713     -0.12    0.9070
+smb               1   0.77226         2.32957      0.33    0.7537
+
+----------------------------------------------------- permno=10107 -----------------------------------------------------
+
+                                                  The MEANS Procedure
+
+ Variable        N           Mean        Std Dev        Minimum        Maximum
+ -----------------------------------------------------------------------------
+ ret             9      0.0062222      0.0152849     -0.0178000      0.0234000
+ -----------------------------------------------------------------------------
+
+
+----------------------------------------------------- permno=12060 -----------------------------------------------------
+
+                                                  The MEANS Procedure
+
+ Variable        N           Mean        Std Dev        Minimum        Maximum
+ -----------------------------------------------------------------------------
+ ret             9      0.0039667      0.0103059     -0.0123000      0.0156000
+ -----------------------------------------------------------------------------
+
+
+----------------------------------------------------- permno=12282 -----------------------------------------------------
+
+                                                  The MEANS Procedure
+
+ Variable        N           Mean        Std Dev        Minimum        Maximum
+ -----------------------------------------------------------------------------
+ ret             9      0.0016111      0.0070743     -0.0089000      0.0112000
+ -----------------------------------------------------------------------------
+
+                        permno=10107
+
+                                                The UNIVARIATE Procedure
+                                                     Variable:  ret
+
+                                                        Moments
+
+N                                  9    Sum Weights                        9
+Mean                        0.006222    Sum Observations            0.056000
+Std Deviation               0.015285    Variance                    0.000234
+Skewness                   -0.692658    Kurtosis                   -1.206100
+Uncorrected SS              0.002217    Corrected SS                0.001869
+Coeff Variation           245.649535    Std Error Mean              0.005095
+
+         Basic Statistical Measures         
+
+Location             Variability            
+--------  ---------  -------------  --------
+Mean       0.006222  Std Deviation  0.015285
+Median     0.012500  Variance       0.000234
+Mode      -0.017800  Range          0.041200
+
+Quantiles (Definition 5)
+
+Quantile     Estimate
+----------  ---------
+0% Min      -0.017800
+1%          -0.017800
+5%          -0.017800
+10%         -0.017800
+25% Q1      -0.006700
+50% Median   0.012500
+75% Q3       0.016700
+90%          0.023400
+95%          0.023400
+99%          0.023400
+100% Max     0.023400
+
+         Extreme Observations          
+
+Lowest               Highest           
+--------  ---------  --------  --------
+Value     -0.017800  Value     0.012500
+Value     -0.014500  Value     0.013400
+Value     -0.006700  Value     0.016700
+Value      0.008900  Value     0.020100
+Value      0.012500  Value     0.023400
+
+
+
+
+         Tests for Location          
+
+Test                Statistic   p Value
+------------------  ---------  --------
+Student's t         1.221252056  0.256757279
+Sign                      1.5  0.5078125
+Signed Rank                19  0.260393046
+
+
+                        permno=12060
+
+                                                The UNIVARIATE Procedure
+                                                     Variable:  ret
+
+                                                        Moments
+
+N                                  9    Sum Weights                        9
+Mean                        0.003967    Sum Observations            0.035700
+Std Deviation               0.010306    Variance                    0.000106
+Skewness                   -0.525500    Kurtosis                   -1.279155
+Uncorrected SS              0.000991    Corrected SS                0.000850
+Coeff Variation           259.813737    Std Error Mean              0.003435
+
+         Basic Statistical Measures         
+
+Location             Variability            
+--------  ---------  -------------  --------
+Mean       0.003967  Std Deviation  0.010306
+Median     0.006700  Variance       0.000106
+Mode      -0.012300  Range          0.027900
+
+Quantiles (Definition 5)
+
+Quantile     Estimate
+----------  ---------
+0% Min      -0.012300
+1%          -0.012300
+5%          -0.012300
+10%         -0.012300
+25% Q1      -0.004500
+50% Median   0.006700
+75% Q3       0.012300
+90%          0.015600
+95%          0.015600
+99%          0.015600
+100% Max     0.015600
+
+         Extreme Observations          
+
+Lowest               Highest           
+--------  ---------  --------  --------
+Value     -0.012300  Value     0.006700
+Value     -0.008900  Value     0.008900
+Value     -0.004500  Value     0.012300
+Value      0.003400  Value     0.014500
+Value      0.006700  Value     0.015600
+
+
+
+
+         Tests for Location          
+
+Test                Statistic   p Value
+------------------  ---------  --------
+Student's t         1.154673359  0.281547425
+Sign                      1.5  0.5078125
+Signed Rank                19  0.260393046
+
+
+                        permno=12282
+
+                                                The UNIVARIATE Procedure
+                                                     Variable:  ret
+
+                                                        Moments
+
+N                                  9    Sum Weights                        9
+Mean                        0.001611    Sum Observations            0.014500
+Std Deviation               0.007074    Variance                    0.000050
+Skewness                   -0.164778    Kurtosis                   -1.595829
+Uncorrected SS              0.000424    Corrected SS                0.000400
+Coeff Variation           439.096196    Std Error Mean              0.002358
+
+         Basic Statistical Measures         
+
+Location             Variability            
+--------  ---------  -------------  --------
+Mean       0.001611  Std Deviation  0.007074
+Median     0.003400  Variance       0.000050
+Mode      -0.003400  Range          0.020100
+
+     NOTE: The mode displayed is the smallest of 2 modes with a count of 2.
+
+Quantiles (Definition 5)
+
+Quantile     Estimate
+----------  ---------
+0% Min      -0.008900
+1%          -0.008900
+5%          -0.008900
+10%         -0.008900
+25% Q1      -0.003400
+50% Median   0.003400
+75% Q3       0.007800
+90%          0.011200
+95%          0.011200
+99%          0.011200
+100% Max     0.011200
+
+         Extreme Observations          
+
+Lowest               Highest           
+--------  ---------  --------  --------
+Value     -0.008900  Value     0.003400
+Value     -0.005600  Value     0.005600
+Value     -0.003400  Value     0.007800
+Value     -0.003400  Value     0.007800
+Value      0.003400  Value     0.011200
+
+
+
+
+         Tests for Location          
+
+Test                Statistic   p Value
+------------------  ---------  --------
+Student's t         0.683221587  0.51376326
+Sign                      0.5         1
+Signed Rank                12  0.477196481
+

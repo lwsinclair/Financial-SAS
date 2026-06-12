@@ -1,0 +1,352 @@
+                                                The UNIVARIATE Procedure
+                                                    Variable:  mktrf
+
+                                                        Moments
+
+N                                 15    Sum Weights                       15
+Mean                        0.002947    Sum Observations            0.044200
+Std Deviation               0.007008    Variance                    0.000049
+Skewness                   -0.538807    Kurtosis                   -1.063261
+Uncorrected SS              0.000818    Corrected SS                0.000687
+Coeff Variation           237.812218    Std Error Mean              0.001809
+
+        Basic Statistical Measures         
+
+Location            Variability            
+--------  --------  -------------  --------
+Mean      0.002947  Std Deviation  0.007008
+Median    0.004500  Variance       0.000049
+Mode      0.004500  Range          0.021200
+
+Quantiles (Definition 5)
+
+Quantile     Estimate
+----------  ---------
+0% Min      -0.008900
+1%          -0.008900
+5%          -0.008900
+10%         -0.007800
+25% Q1      -0.003400
+50% Median   0.004500
+75% Q3       0.008200
+90%          0.011200
+95%          0.012300
+99%          0.012300
+100% Max     0.012300
+
+         Extreme Observations          
+
+Lowest               Highest           
+--------  ---------  --------  --------
+Value     -0.008900  Value     0.007800
+Value     -0.007800  Value     0.008200
+Value     -0.006700  Value     0.009100
+Value     -0.003400  Value     0.011200
+Value     -0.002300  Value     0.012300
+
+
+
+
+         Tests for Location          
+
+Test                Statistic   p Value
+------------------  ---------  --------
+Student's t         1.628588883  0.12568705
+Sign                      2.5  0.301757813
+Signed Rank                55  0.118312739
+
+
+                                                The UNIVARIATE Procedure
+                                                     Variable:  hml
+
+                                                        Moments
+
+N                                 15    Sum Weights                       15
+Mean                        0.001033    Sum Observations            0.015500
+Std Deviation               0.003839    Variance                    0.000015
+Skewness                   -0.316763    Kurtosis                   -1.110882
+Uncorrected SS              0.000222    Corrected SS                0.000206
+Coeff Variation           371.518325    Std Error Mean              0.000991
+
+         Basic Statistical Measures         
+
+Location             Variability            
+--------  ---------  -------------  --------
+Mean       0.001033  Std Deviation  0.003839
+Median     0.002100  Variance       0.000015
+Mode      -0.001200  Range          0.012300
+
+     NOTE: The mode displayed is the smallest of 3 modes with a count of 2.
+
+Quantiles (Definition 5)
+
+Quantile     Estimate
+----------  ---------
+0% Min      -0.005600
+1%          -0.005600
+5%          -0.005600
+10%         -0.004500
+25% Q1      -0.002300
+50% Median   0.002100
+75% Q3       0.004500
+90%          0.005600
+95%          0.006700
+99%          0.006700
+100% Max     0.006700
+
+         Extreme Observations          
+
+Lowest               Highest           
+--------  ---------  --------  --------
+Value     -0.005600  Value     0.003400
+Value     -0.004500  Value     0.004500
+Value     -0.003400  Value     0.004500
+Value     -0.002300  Value     0.005600
+Value     -0.001200  Value     0.006700
+
+
+
+
+         Tests for Location          
+
+Test                Statistic   p Value
+------------------  ---------  --------
+Student's t         1.042474377  0.314860022
+Sign                      1.5  0.60723877
+Signed Rank                36  0.30662416
+
+
+                                                The UNIVARIATE Procedure
+                                                     Variable:  smb
+
+                                                        Moments
+
+N                                 15    Sum Weights                       15
+Mean                        0.001260    Sum Observations            0.018900
+Std Deviation               0.003600    Variance                    0.000013
+Skewness                   -0.122452    Kurtosis                   -1.498412
+Uncorrected SS              0.000205    Corrected SS                0.000181
+Coeff Variation           285.726883    Std Error Mean              0.000930
+
+        Basic Statistical Measures         
+
+Location            Variability            
+--------  --------  -------------  --------
+Mean      0.001260  Std Deviation  0.003600
+Median    0.001900  Variance       0.000013
+Mode      0.003400  Range          0.010800
+
+Quantiles (Definition 5)
+
+Quantile     Estimate
+----------  ---------
+0% Min      -0.004100
+1%          -0.004100
+5%          -0.004100
+10%         -0.003400
+25% Q1      -0.002300
+50% Median   0.001900
+75% Q3       0.004100
+90%          0.005600
+95%          0.006700
+99%          0.006700
+100% Max     0.006700
+
+         Extreme Observations          
+
+Lowest               Highest           
+--------  ---------  --------  --------
+Value     -0.004100  Value     0.003400
+Value     -0.003400  Value     0.004100
+Value     -0.002800  Value     0.005200
+Value     -0.002300  Value     0.005600
+Value     -0.001900  Value     0.006700
+
+
+
+
+         Tests for Location          
+
+Test                Statistic   p Value
+------------------  ---------  --------
+Student's t         1.355484407  0.196728621
+Sign                      1.5  0.60723877
+Signed Rank                47  0.181971308
+
+
+                                                The UNIVARIATE Procedure
+                                                     Variable:  rf
+
+                                                        Moments
+
+N                                 15    Sum Weights                       15
+Mean                        0.000196    Sum Observations            0.002940
+Std Deviation               0.000000    Variance                    0.000000
+Skewness                           .    Kurtosis                           .
+Uncorrected SS              0.000001    Corrected SS                0.000000
+Coeff Variation             0.000000    Std Error Mean              0.000000
+
+        Basic Statistical Measures         
+
+Location            Variability            
+--------  --------  -------------  --------
+Mean      0.000196  Std Deviation  0.000000
+Median    0.000196  Variance       0.000000
+Mode      0.000196  Range          0.000000
+
+Quantiles (Definition 5)
+
+Quantile    Estimate
+----------  --------
+0% Min      0.000196
+1%          0.000196
+5%          0.000196
+10%         0.000196
+25% Q1      0.000196
+50% Median  0.000196
+75% Q3      0.000196
+90%         0.000196
+95%         0.000196
+99%         0.000196
+100% Max    0.000196
+
+         Extreme Observations         
+
+Lowest              Highest           
+--------  --------  --------  --------
+Value     0.000196  Value     0.000196
+Value     0.000196  Value     0.000196
+Value     0.000196  Value     0.000196
+Value     0.000196  Value     0.000196
+Value     0.000196  Value     0.000196
+
+
+
+
+         Tests for Location          
+
+Test                Statistic   p Value
+------------------  ---------  --------
+Student's t                 .         .
+Sign                      7.5  0.000061035
+Signed Rank               120  0.00065506
+
+                                                The UNIVARIATE Procedure
+                                                   Variable:  permno
+
+                                                        Moments
+
+N                                 27    Sum Weights                       27
+Mean                    11483.000000    Sum Observations       310041.000000
+Std Deviation             995.805704    Variance               991629.000000
+Skewness                   -0.720496    Kurtosis                   -1.560000
+Uncorrected SS        3585983157.000000    Corrected SS          25782354.000000
+Coeff Variation             8.672000    Std Error Mean            191.642897
+
+             Basic Statistical Measures             
+
+Location                Variability                 
+--------  ------------  -------------  -------------
+Mean      11483.000000  Std Deviation     995.805704
+Median    12060.000000  Variance       991629.000000
+Mode      10107.000000  Range            2175.000000
+
+     NOTE: The mode displayed is the smallest of 3 modes with a count of 9.
+
+Quantiles (Definition 5)
+
+Quantile        Estimate
+----------  ------------
+0% Min      10107.000000
+1%          10107.000000
+5%          10107.000000
+10%         10107.000000
+25% Q1      10107.000000
+50% Median  12060.000000
+75% Q3      12282.000000
+90%         12282.000000
+95%         12282.000000
+99%         12282.000000
+100% Max    12282.000000
+
+             Extreme Observations             
+
+Lowest                  Highest               
+--------  ------------  --------  ------------
+Value     10107.000000  Value     12282.000000
+Value     10107.000000  Value     12282.000000
+Value     10107.000000  Value     12282.000000
+Value     10107.000000  Value     12282.000000
+Value     10107.000000  Value     12282.000000
+
+
+
+
+         Tests for Location          
+
+Test                Statistic   p Value
+------------------  ---------  --------
+Student's t         59.918735185         0
+Sign                     13.5  0.000000015
+Signed Rank               378  0.000005612
+
+
+                                                The UNIVARIATE Procedure
+                                                     Variable:  ret
+
+                                                        Moments
+
+N                                 27    Sum Weights                       27
+Mean                        0.003933    Sum Observations            0.106200
+Std Deviation               0.011120    Variance                    0.000124
+Skewness                   -0.278185    Kurtosis                   -0.887072
+Uncorrected SS              0.003632    Corrected SS                0.003215
+Coeff Variation           282.701558    Std Error Mean              0.002140
+
+         Basic Statistical Measures         
+
+Location             Variability            
+--------  ---------  -------------  --------
+Mean       0.003933  Std Deviation  0.011120
+Median     0.006700  Variance       0.000124
+Mode      -0.008900  Range          0.041200
+
+     NOTE: The mode displayed is the smallest of 5 modes with a count of 2.
+
+Quantiles (Definition 5)
+
+Quantile     Estimate
+----------  ---------
+0% Min      -0.017800
+1%          -0.017800
+5%          -0.014500
+10%         -0.012300
+25% Q1      -0.005600
+50% Median   0.006700
+75% Q3       0.012500
+90%          0.016700
+95%          0.020100
+99%          0.023400
+100% Max     0.023400
+
+         Extreme Observations          
+
+Lowest               Highest           
+--------  ---------  --------  --------
+Value     -0.017800  Value     0.014500
+Value     -0.014500  Value     0.015600
+Value     -0.012300  Value     0.016700
+Value     -0.008900  Value     0.020100
+Value     -0.008900  Value     0.023400
+
+
+
+
+         Tests for Location          
+
+Test                Statistic   p Value
+------------------  ---------  --------
+Student's t         1.838034588  0.077509971
+Sign                      3.5  0.247788563
+Signed Rank               146  0.079460425
+

@@ -1,0 +1,8 @@
+{
+  "bundle": "t003_dataset_verification",
+  "source_file": "Data Set Verification.sas",
+  "source_blob_sha": "6978a8c64a06cbaa1c83515f60df0f1e2aa9c6fd",
+  "source_commit": "2e9af1cb97929de1d89f265655933a3d8f0b2a44",
+  "tier": "real_data",
+  "notes": "PROC UNIVARIATE descriptive stats on FF factors and stock returns; LIBNAME replaced with inline DATALINES mock data"
+}

@@ -1,0 +1,8 @@
+{
+  "bundle": "t001_cape_gold_forecasting",
+  "source_file": "CAPE + Gold Forecasting.sas",
+  "source_blob_sha": "a749d9db4c0fbf80728da4a93a8724416975c0c9",
+  "source_commit": "2e9af1cb97929de1d89f265655933a3d8f0b2a44",
+  "tier": "real_data",
+  "notes": "CAPE vs 7yr S&P/gold return forecasting; hardcoded CSV path rewritten to ./input/PA6_DATA.csv with 20 mock rows"
+}
